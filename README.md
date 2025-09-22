@@ -1,4 +1,5 @@
 # COMPACT Benchmark
+COMPutation And Communication Test. 
 This project is part of my work as researcher at the Computer Systems lab of [ICCS](https://www.iccs.gr/). It is
 also a continuation of some concepts from my thesis. A summary for this work can be seen bellow, while the code
 for a C++ MPI benchmark developed for it can be found on this repo.
